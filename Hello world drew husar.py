@@ -1,0 +1,2 @@
+PRINT("""HERE IS A QUOUTE "CARPE DIEM".""")
+
